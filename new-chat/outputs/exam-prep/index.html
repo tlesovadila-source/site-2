@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb"><title>Подготовка к экзамену по базам данных</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .test-card { grid-template-columns: 44px minmax(0, 1fr) auto 12px; }
+    .test-title, .test-desc { display: block; }
+  </style>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#" aria-label="На главную"><span class="brand-mark">БД</span><span>Экзамен<span class="brand-muted"> · тренажёр</span></span></a><div class="top-note"><span class="live-dot"></span>Ваш прогресс сохраняется автоматически</div></header>
+  <main id="app" class="shell"></main>
+  <footer class="footer">Тренажёр для самостоятельной подготовки <span>·</span> 300 вопросов из экзаменационного файла</footer>
+  <script src="questions.js"></script><script src="quiz-core.js"></script><script src="app.js"></script>
+</body>
+</html>
